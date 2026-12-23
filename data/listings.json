@@ -10,12 +10,252 @@
         "count": 240
       }
     },
-    "started_at": "2026-12-22T19:23:41Z",
+    "started_at": "2026-12-23T01:26:35Z",
     "mode": "live",
-    "finished_at": "2026-12-22T19:24:22Z",
+    "finished_at": "2026-12-23T01:27:14Z",
     "total_listings": 202
   },
   "listings": [
+    {
+      "id": "ss-lv-fjbjp",
+      "source_id": "fjbjp",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/centre/fjbjp.html",
+      "type": "apartment",
+      "title": "Izīrē modernu , mājīgu un saulainu dzīvokli Rīgā. Gaumīgi i",
+      "district": "Centrs",
+      "street": "Dainas 10",
+      "price": 780.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 2,
+      "area": 41.0,
+      "floor": "6/7",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1583/395651/79130019.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "8538c5e93052128a"
+    },
+    {
+      "id": "ss-lv-chcbxo",
+      "source_id": "chcbxo",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/purvciems/chcbxo.html",
+      "type": "apartment",
+      "title": "Piedāvājumā uz īri dzīvoklis Purvciemā ar lodžiju un 3 istabām.",
+      "district": "Purvciems",
+      "street": "Ilūkstes 109",
+      "price": 400.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 3,
+      "area": 62.0,
+      "floor": "1/9",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1581/395146/79029052.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "c6596df34193cadc"
+    },
+    {
+      "id": "ss-lv-bgpfm",
+      "source_id": "bgpfm",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/purvciems/bgpfm.html",
+      "type": "apartment",
+      "title": "Izīrē plašu 3-istabu ģimenes dzīvokli Purvciemā, 80 m², trīs ies",
+      "district": "Purvciems",
+      "street": "Brantkalna 4",
+      "price": 450.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 3,
+      "area": 80.0,
+      "floor": "4/4",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1583/395650/79129871.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "9bbdaa9d61fdfc10"
+    },
+    {
+      "id": "ss-lv-cfmnnb",
+      "source_id": "cfmnnb",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/grizinkalns/cfmnnb.html",
+      "type": "apartment",
+      "title": "Ilgtermiņa īrei jaunā projektā tiek piedāvāta 30 kv. m studija p",
+      "district": "Grīziņkalns",
+      "street": "Sapieru 3B",
+      "price": 375.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 1,
+      "area": 30.0,
+      "floor": "4/5",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/7/1381/345063/69012468.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "e816c73826e28aa1"
+    },
+    {
+      "id": "ss-lv-celjlf",
+      "source_id": "celjlf",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/ziepniekkalns/celjlf.html",
+      "type": "apartment",
+      "title": "Izīrē 2 istabu dzīvokli Rīgā, Ziepniekkalnā, Valdeķu ielā 5A.",
+      "district": "Ziepniekkalns",
+      "street": "Valdeķu 5A",
+      "price": 270.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 2,
+      "area": 42.0,
+      "floor": "2/4",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1568/391929/78385722.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "dce08bcfcdc179ba"
+    },
+    {
+      "id": "ss-lv-dcind",
+      "source_id": "dcind",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/vecmilgravis/dcind.html",
+      "type": "apartment",
+      "title": "Izīrēju uz ilgstošu laiku gaišu un sakoptu 1. istabas dzīvokli V",
+      "district": "Vecmīlgrāvis",
+      "street": "Gliemežu 5",
+      "price": 280.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 1,
+      "area": 40.0,
+      "floor": "3/5",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1583/395642/79128365.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "790218bd87d95057"
+    },
+    {
+      "id": "ss-lv-cgkehh",
+      "source_id": "cgkehh",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/mezhapark/cgkehh.html",
+      "type": "apartment",
+      "title": "Īpašnieks izīrē siltu, saulainu un gaišu 1 istabu dzīvokli Mežap",
+      "district": "Mežaparks",
+      "street": "Ezermalas 2 k-2",
+      "price": 340.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 1,
+      "area": 35.0,
+      "floor": "12/12",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1582/395381/79076052.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "a28ccbbe7506a7a6"
+    },
+    {
+      "id": "ss-lv-admdc",
+      "source_id": "admdc",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/centre/admdc.html",
+      "type": "apartment",
+      "title": "Izīrē plašu, tikko izremontētu 4 istabu dzīvokli Rīgas centrā, B",
+      "district": "Centrs",
+      "street": "Bruņinieku 20",
+      "price": 2000.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 4,
+      "area": 103.0,
+      "floor": "2/5",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1578/394409/78881798.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "87aca0460ac543ef"
+    },
+    {
+      "id": "ss-lv-chbphm",
+      "source_id": "chbphm",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/purvciems/chbphm.html",
+      "type": "apartment",
+      "title": "Izīrēju gaišu un mēbelētu 3-istabu dzīvokli Purvciemā. Dzīvoklis",
+      "district": "Purvciems",
+      "street": "Staiceles 1k2",
+      "price": 550.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 3,
+      "area": 63.0,
+      "floor": "4/9",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1579/394706/78941096.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "4b121b514743462c"
+    },
+    {
+      "id": "ss-lv-aolhe",
+      "source_id": "aolhe",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/teika/aolhe.html",
+      "type": "apartment",
+      "title": "Īrei pieejams trīsistabu dzīvoklis Teikā. Dzīvoklī veikts ko",
+      "district": "Teika",
+      "street": "Vijciema 14",
+      "price": 585.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": 3,
+      "area": 62.0,
+      "floor": "3/3",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1583/395636/79127024.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
+      "dedup_hash": "67d81c615875b967"
+    },
     {
       "id": "ss-lv-dmmpj",
       "source_id": "dmmpj",
@@ -36,8 +276,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "b4262372050d7329"
     },
     {
@@ -60,8 +300,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "18f8066c41295f4a"
     },
     {
@@ -84,8 +324,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "856d304d12ab53c1"
     },
     {
@@ -108,8 +348,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "889b95a841caa2f6"
     },
     {
@@ -132,8 +372,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "965304dea6bf5477"
     },
     {
@@ -156,8 +396,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "9d0ba14f28ffdf0c"
     },
     {
@@ -180,8 +420,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "dee80f2e004dfbc1"
     },
     {
@@ -204,8 +444,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "34d8022462b29c0f"
     },
     {
@@ -228,8 +468,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "9904cf055f4065b2"
     },
     {
@@ -252,8 +492,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "66bc6e8dd2f0feeb"
     },
     {
@@ -276,8 +516,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "32dbf445145da537"
     },
     {
@@ -300,8 +540,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "77df9b1112e396fd"
     },
     {
@@ -324,8 +564,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "4a9d0a6535658bae"
     },
     {
@@ -348,8 +588,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "77b99f79fd03609f"
     },
     {
@@ -372,8 +612,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "cff8264f3beb712e"
     },
     {
@@ -396,8 +636,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "e12287a0ffa577fc"
     },
     {
@@ -420,8 +660,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "386509c798d2fd59"
     },
     {
@@ -444,8 +684,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "31309755a0df57fb"
     },
     {
@@ -468,8 +708,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:38Z",
+      "last_seen": "2026-12-23T01:26:38Z",
       "dedup_hash": "98780642723bedf6"
     },
     {
@@ -492,8 +732,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "17344a826e24bbab"
     },
     {
@@ -516,8 +756,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "208a922313689cd9"
     },
     {
@@ -540,8 +780,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "6169c16ef61c1ac4"
     },
     {
@@ -564,8 +804,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "6eb4cc4ab042d53d"
     },
     {
@@ -588,8 +828,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "e09d38ad3a557819"
     },
     {
@@ -612,8 +852,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "d720ad020415f806"
     },
     {
@@ -636,8 +876,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "29952cb7be76026e"
     },
     {
@@ -660,8 +900,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "01fcf5e32ca981ab"
     },
     {
@@ -684,8 +924,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:45Z",
-      "last_seen": "2026-12-22T19:23:45Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "d13db914a5c0408c"
     },
     {
@@ -708,8 +948,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "a8e55f42af8801cb"
     },
     {
@@ -732,8 +972,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "309583fc874bfcb5"
     },
     {
@@ -756,8 +996,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "456e758636cf6cfd"
     },
     {
@@ -780,8 +1020,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "5cbbe5ef84c326fb"
     },
     {
@@ -804,8 +1044,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "a48d353d816e4d51"
     },
     {
@@ -828,8 +1068,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "79bb48861a21c830"
     },
     {
@@ -852,8 +1092,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "4cae7cc9fd92b5fb"
     },
     {
@@ -876,8 +1116,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "3b001393aaa47a97"
     },
     {
@@ -900,8 +1140,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "3a6c93f6d3179bee"
     },
     {
@@ -924,8 +1164,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "86adde5d82da73e2"
     },
     {
@@ -948,8 +1188,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "d5b61aef225f38d3"
     },
     {
@@ -972,8 +1212,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "f27f5935a0ea496c"
     },
     {
@@ -996,8 +1236,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "8818b34d4f16dafe"
     },
     {
@@ -1020,8 +1260,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "7a892dbba6cfa744"
     },
     {
@@ -1044,8 +1284,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "72f1433ebbb0e57a"
     },
     {
@@ -1068,8 +1308,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "0a8a6b543a6a2290"
     },
     {
@@ -1092,8 +1332,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "dd30fbe5b6cd6f78"
     },
     {
@@ -1116,8 +1356,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "24f91524d2e25b64"
     },
     {
@@ -1140,8 +1380,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "dc366305d817f220"
     },
     {
@@ -1164,8 +1404,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:42Z",
+      "last_seen": "2026-12-23T01:26:42Z",
       "dedup_hash": "f87db27040139850"
     },
     {
@@ -1188,8 +1428,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "e11cc4ef9437b0fc"
     },
     {
@@ -1212,8 +1452,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "78a4557649c038d4"
     },
     {
@@ -1236,8 +1476,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "69ce1b6a63b12294"
     },
     {
@@ -1260,8 +1500,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "fb8190fd5f371c51"
     },
     {
@@ -1284,8 +1524,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "65beab55d4ac6021"
     },
     {
@@ -1308,8 +1548,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "b72576bec58a9c6b"
     },
     {
@@ -1332,8 +1572,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "2fd39db3ec32fba9"
     },
     {
@@ -1356,8 +1596,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "027a7df9a5d55c20"
     },
     {
@@ -1380,8 +1620,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:49Z",
-      "last_seen": "2026-12-22T19:23:49Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "ca33c2545c3bcbd7"
     },
     {
@@ -1404,8 +1644,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "287da629b44001d7"
     },
     {
@@ -1428,8 +1668,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "7d90000f2d7f4b0c"
     },
     {
@@ -1452,8 +1692,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "47719b501ee105c8"
     },
     {
@@ -1476,8 +1716,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "217b4ac9473b0087"
     },
     {
@@ -1500,8 +1740,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "df8deb9c1d27d8f3"
     },
     {
@@ -1524,8 +1764,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "7501ecf95445251d"
     },
     {
@@ -1548,8 +1788,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "05b21155d392ed75"
     },
     {
@@ -1572,8 +1812,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "afe87ca35ba051e5"
     },
     {
@@ -1596,8 +1836,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "1ec3737d5921dcef"
     },
     {
@@ -1620,249 +1860,9 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
+      "first_seen": "2026-12-23T01:26:45Z",
+      "last_seen": "2026-12-23T01:26:45Z",
       "dedup_hash": "846b9a600a966b98"
-    },
-    {
-      "id": "ss-lv-agmpd",
-      "source_id": "agmpd",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/centre/agmpd.html",
-      "type": "apartment",
-      "title": "Lv: Izīrē elegantu un gaišu dzīvokli renovētā ēkā pašā centrā ar",
-      "district": "Centrs",
-      "street": "Brīvības 39a",
-      "price": 1300.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 4,
-      "area": 93.0,
-      "floor": "5/6",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1583/395562/79112387.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "8d92944cf0c34300"
-    },
-    {
-      "id": "ss-lv-epboh",
-      "source_id": "epboh",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/centre/epboh.html",
-      "type": "apartment",
-      "title": "Dzīvoklis pieejams no janvāra sākuma. Whatsapp saziņa. Apartme",
-      "district": "Centrs",
-      "street": "Tērbatas 20",
-      "price": 520.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 2,
-      "area": 35.0,
-      "floor": "6/6",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1583/395562/79112227.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "62ee98d01ec1456f"
-    },
-    {
-      "id": "ss-lv-albdk",
-      "source_id": "albdk",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/yugla/albdk.html",
-      "type": "apartment",
-      "title": "Kvalitatīvs, mājīgs dzīvoklis. Metāla durvis. Tīra, renovēta kāp",
-      "district": "Jugla",
-      "street": "Salamandras 3",
-      "price": 400.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 1,
-      "area": 42.0,
-      "floor": "3/8",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1575/393723/78744578.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "2372fff90e5203fd"
-    },
-    {
-      "id": "ss-lv-dmlnj",
-      "source_id": "dmlnj",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/plyavnieki/dmlnj.html",
-      "type": "apartment",
-      "title": "Izīrē mēbelētu divistabu dzīvokli (64 m²) jaunajā projektā Rīgā,",
-      "district": "Pļavnieki",
-      "street": "Saharova 8",
-      "price": 500.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 2,
-      "area": 64.0,
-      "floor": "4/9",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1583/395540/79107866.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "a8d6f6fa14a8f39a"
-    },
-    {
-      "id": "ss-lv-boefg",
-      "source_id": "boefg",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/purvciems/boefg.html",
-      "type": "apartment",
-      "title": "Studijas tipa dzīvoklis jaunajā projektā Nīcgales Spāres, piecst",
-      "district": "Purvciems",
-      "street": "Nīcgales X",
-      "price": 440.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 1,
-      "area": 28.0,
-      "floor": "4/5",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1583/395521/79104104.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "55eaeeeef2d4caaa"
-    },
-    {
-      "id": "ss-lv-ammhf",
-      "source_id": "ammhf",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/centre/ammhf.html",
-      "type": "apartment",
-      "title": "Skaists un gaišs dzīvoklis Rīgas centrā. Ēka ir vēsturisks arhit",
-      "district": "Centrs",
-      "street": "Barona 76",
-      "price": 670.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 3,
-      "area": 58.0,
-      "floor": "5/6",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1583/395559/79111781.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "ba84d1cee5329e21"
-    },
-    {
-      "id": "ss-lv-fbomx",
-      "source_id": "fbomx",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/kengarags/fbomx.html",
-      "type": "apartment",
-      "title": "Сдаётся светлая и уютная двухкомнатная квартира в Риге, в районе",
-      "district": "Ķengarags",
-      "street": "Salaspils 6",
-      "price": 380.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 2,
-      "area": 37.0,
-      "floor": "2/5",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1583/395559/79111661.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "5b103f77f077bd2b"
-    },
-    {
-      "id": "ss-lv-fgxhi",
-      "source_id": "fgxhi",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/agenskalns/fgxhi.html",
-      "type": "apartment",
-      "title": "Elegants 4 istabu dzīvoklis ilgtermiņa īrei Āgenskalnā – Slokas",
-      "district": "Āgenskalns",
-      "street": "Slokas 31",
-      "price": 1430.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 4,
-      "area": 110.0,
-      "floor": "3/4",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1583/395559/79111607.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "408bd8ccf573f052"
-    },
-    {
-      "id": "ss-lv-egkhn",
-      "source_id": "egkhn",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/centre/egkhn.html",
-      "type": "apartment",
-      "title": "Izīrē 2 istabu dzīvokli pilsētas centrā ar visām ērtībām , daļēj",
-      "district": "Centrs",
-      "street": "Bruņinieku 75",
-      "price": 380.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 2,
-      "area": 57.0,
-      "floor": "2/6",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1575/393668/78733495.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "62e00f650abfc4d3"
-    },
-    {
-      "id": "ss-lv-flngf",
-      "source_id": "flngf",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/flats/riga/maskavas-priekshpilseta/flngf.html",
-      "type": "apartment",
-      "title": "Сдаётся 2 комнатная квартира. Одна комната изолированная, вторая",
-      "district": "Latgales priekšpilsēta",
-      "street": "Ludzas 37",
-      "price": 180.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": 2,
-      "area": 42.0,
-      "floor": "4/5",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1583/395557/79111380.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:53Z",
-      "last_seen": "2026-12-22T19:23:53Z",
-      "dedup_hash": "4707372524176e4d"
     },
     {
       "id": "ss-lv-bemcji",
@@ -1884,8 +1884,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "7510ee2b14b4d31c"
     },
     {
@@ -1908,8 +1908,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "9280414e19a69f5c"
     },
     {
@@ -1932,8 +1932,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "85314df8e496a09c"
     },
     {
@@ -1956,8 +1956,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "3175bfea5ae6ceaa"
     },
     {
@@ -1980,8 +1980,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "88341cf03e44fc5c"
     },
     {
@@ -2004,8 +2004,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "ffd5ecaaf9898dd6"
     },
     {
@@ -2028,8 +2028,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "69ba2732cc82b98d"
     },
     {
@@ -2052,8 +2052,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "23c46d284f13663d"
     },
     {
@@ -2076,8 +2076,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "4fa4e8ae189ff97b"
     },
     {
@@ -2100,33 +2100,9 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "0a4be326384c0ff4"
-    },
-    {
-      "id": "ss-lv-bbbfl",
-      "source_id": "bbbfl",
-      "source_domain": "ss.lv",
-      "source_url": "https://www.ss.lv/msg/lv/real-estate/homes-summer-residences/riga-region/incukalna-nov/incukalns/bbbfl.html",
-      "type": "house",
-      "title": "Izīrē māju, ar visām ērtībām. Inčukalns Lazdu iela 20 Gaiša, silta,",
-      "district": "Unknown",
-      "street": "Izīrē māju, ar visām ērtībām. Inčukalns Lazdu iela 20 Gaiša, silta,",
-      "price": 750.0,
-      "price_unit": "per_month",
-      "currency": "EUR",
-      "rooms": null,
-      "area": 85.0,
-      "floor": "1",
-      "year": null,
-      "image": "https://i.ss.lv/gallery/8/1582/395469/79093641.jpg",
-      "description": "",
-      "amenities": [],
-      "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
-      "dedup_hash": "e46619ef13771b41"
     },
     {
       "id": "ss-lv-aikcc",
@@ -2148,8 +2124,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "1aa9a0dbdb0809b3"
     },
     {
@@ -2172,8 +2148,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "d0450dbe7d840f51"
     },
     {
@@ -2196,8 +2172,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "e1ab7d8a11add070"
     },
     {
@@ -2220,8 +2196,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "239e8e12a6e73e61"
     },
     {
@@ -2244,8 +2220,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "e239667e1ab68506"
     },
     {
@@ -2268,8 +2244,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "fb5e49b949fc123e"
     },
     {
@@ -2292,8 +2268,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "d668a357d69d55aa"
     },
     {
@@ -2316,8 +2292,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "8e41b7e1f3fd6761"
     },
     {
@@ -2340,8 +2316,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "d4f97f9c3499c12d"
     },
     {
@@ -2364,8 +2340,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "c3b4fc0af3b6bfdf"
     },
     {
@@ -2388,8 +2364,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "8bb3b58b36cfb621"
     },
     {
@@ -2412,8 +2388,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "c996c3fb9d9b6356"
     },
     {
@@ -2436,8 +2412,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "e8bea060460a4f4a"
     },
     {
@@ -2460,8 +2436,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "8b59f35427b962d7"
     },
     {
@@ -2484,8 +2460,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "dae6ab3f988a7307"
     },
     {
@@ -2508,8 +2484,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "cc5cbca702988261"
     },
     {
@@ -2532,8 +2508,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "bdae7d918dc5c3a7"
     },
     {
@@ -2556,8 +2532,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "5f5a8b9f599ac5ea"
     },
     {
@@ -2580,8 +2556,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:23:57Z",
-      "last_seen": "2026-12-22T19:23:57Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "100375f20853fa2a"
     },
     {
@@ -2604,8 +2580,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:50Z",
+      "last_seen": "2026-12-23T01:26:50Z",
       "dedup_hash": "c99cf90c02beae1e"
     },
     {
@@ -2628,8 +2604,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "6bd04db76c0fdefd"
     },
     {
@@ -2652,8 +2628,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "3de5630dede69eef"
     },
     {
@@ -2676,8 +2652,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "f3ffba62dfd776b1"
     },
     {
@@ -2700,8 +2676,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "5fc7f137a11a15e2"
     },
     {
@@ -2724,8 +2700,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "25e00917da5ccf98"
     },
     {
@@ -2748,8 +2724,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "ef74a7daa9cc2989"
     },
     {
@@ -2772,8 +2748,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "84e14c4d5a157c7e"
     },
     {
@@ -2796,8 +2772,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "eb94caa1cd9a3e62"
     },
     {
@@ -2820,8 +2796,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "2bcfadfdc5824de5"
     },
     {
@@ -2844,8 +2820,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "2de3612562583ef7"
     },
     {
@@ -2868,8 +2844,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "3c9631698b43f511"
     },
     {
@@ -2892,8 +2868,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "611cab8afe15d84b"
     },
     {
@@ -2916,8 +2892,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "571480fc628fc5ba"
     },
     {
@@ -2940,8 +2916,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "832b8c96c9fe2acc"
     },
     {
@@ -2964,8 +2940,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "e4b52324e3978873"
     },
     {
@@ -2988,8 +2964,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "d85448a1f6341cc6"
     },
     {
@@ -3012,8 +2988,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "3fd6ee84c0391d42"
     },
     {
@@ -3036,8 +3012,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "08363de1f08489fb"
     },
     {
@@ -3060,8 +3036,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "17445c309b279c8c"
     },
     {
@@ -3084,8 +3060,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "0e4fdc01ea7bee97"
     },
     {
@@ -3108,8 +3084,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "0891d7867bfa120e"
     },
     {
@@ -3132,8 +3108,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "372ea69cbc013825"
     },
     {
@@ -3156,8 +3132,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "9e16f874a64be280"
     },
     {
@@ -3180,8 +3156,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "0f4a554422e8d888"
     },
     {
@@ -3204,8 +3180,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "4f2c210e07e1269b"
     },
     {
@@ -3228,8 +3204,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:01Z",
-      "last_seen": "2026-12-22T19:24:01Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "e6ce32b9f1bd64fb"
     },
     {
@@ -3252,8 +3228,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:54Z",
+      "last_seen": "2026-12-23T01:26:54Z",
       "dedup_hash": "2041fa8650fb0cdb"
     },
     {
@@ -3276,8 +3252,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "5ed5a3629cc39f79"
     },
     {
@@ -3300,8 +3276,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "8cb3f489ab021607"
     },
     {
@@ -3324,8 +3300,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "09f1652eac3b9c1d"
     },
     {
@@ -3348,8 +3324,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "b8d02c135a6b00f7"
     },
     {
@@ -3372,8 +3348,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "bd857da2624f1acb"
     },
     {
@@ -3396,8 +3372,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "18fa340768e6b7bf"
     },
     {
@@ -3420,8 +3396,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "cf5c78a176a274eb"
     },
     {
@@ -3444,8 +3420,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "c26aa4f0150c15bc"
     },
     {
@@ -3468,8 +3444,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "7a7a25df6fd7b3cd"
     },
     {
@@ -3492,8 +3468,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "197cdc199c43f6f7"
     },
     {
@@ -3516,8 +3492,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "fe15dcc9d6ac92cb"
     },
     {
@@ -3540,8 +3516,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "b9c3ca92df079272"
     },
     {
@@ -3564,8 +3540,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "e9e20d3042ecf640"
     },
     {
@@ -3588,8 +3564,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "2e4c69232981f7e0"
     },
     {
@@ -3612,8 +3588,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "783c58548ed4bf94"
     },
     {
@@ -3636,8 +3612,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "cf93920a330cc0c5"
     },
     {
@@ -3660,8 +3636,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "c50eacf4d0a333b8"
     },
     {
@@ -3684,8 +3660,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "b3b1d747c8dfaa3f"
     },
     {
@@ -3708,9 +3684,33 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:06Z",
-      "last_seen": "2026-12-22T19:24:06Z",
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
       "dedup_hash": "a8a3e03af95ecc8b"
+    },
+    {
+      "id": "ss-lv-fixdm",
+      "source_id": "fixdm",
+      "source_domain": "ss.lv",
+      "source_url": "https://www.ss.lv/msg/lv/real-estate/homes-summer-residences/riga-region/saulkrasti/fixdm.html",
+      "type": "house",
+      "title": "Piedāvājam nomai skaistu, modernu un pilnībā aprīkotu ziemas māju un",
+      "district": "Unknown",
+      "street": "Piedāvājam nomai skaistu, modernu un pilnībā aprīkotu ziemas māju un",
+      "price": 3900.0,
+      "price_unit": "per_month",
+      "currency": "EUR",
+      "rooms": null,
+      "area": 246.0,
+      "floor": "2",
+      "year": null,
+      "image": "https://i.ss.lv/gallery/8/1573/393175/78634969.jpg",
+      "description": "",
+      "amenities": [],
+      "sub_type": null,
+      "first_seen": "2026-12-23T01:26:58Z",
+      "last_seen": "2026-12-23T01:26:58Z",
+      "dedup_hash": "5898d01590ef8886"
     },
     {
       "id": "ss-lv-aklxj",
@@ -3732,8 +3732,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "133624194960f307"
     },
     {
@@ -3756,8 +3756,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "6bd029a092ca4158"
     },
     {
@@ -3780,8 +3780,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "151abf5e2d28c798"
     },
     {
@@ -3804,8 +3804,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "535135de7d39f357"
     },
     {
@@ -3828,8 +3828,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "e54b8bb529ba92a4"
     },
     {
@@ -3852,8 +3852,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "143730ab105f991d"
     },
     {
@@ -3876,8 +3876,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "842f37129db2afd6"
     },
     {
@@ -3900,8 +3900,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "c2caf060b9597c89"
     },
     {
@@ -3924,8 +3924,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "8a4e6772e2878a4d"
     },
     {
@@ -3948,8 +3948,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "c37a5600d85e49f4"
     },
     {
@@ -3972,8 +3972,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "2431f6a22b4413a5"
     },
     {
@@ -3996,8 +3996,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "1f9b24f4e82412f6"
     },
     {
@@ -4020,8 +4020,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "949d4269c95cec9e"
     },
     {
@@ -4044,8 +4044,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "c9a3fbcbe8ba64d1"
     },
     {
@@ -4068,8 +4068,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "5fd9ef79d9cde109"
     },
     {
@@ -4092,8 +4092,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "4982dd118b15e0eb"
     },
     {
@@ -4116,8 +4116,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "a8e3229c40a0d081"
     },
     {
@@ -4140,8 +4140,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "4c9fe733cd96bb44"
     },
     {
@@ -4164,8 +4164,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "a2c5062bdf8129a2"
     },
     {
@@ -4188,8 +4188,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "a1292f81bda77e06"
     },
     {
@@ -4212,8 +4212,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "41c4479469d1cf33"
     },
     {
@@ -4236,8 +4236,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:10Z",
-      "last_seen": "2026-12-22T19:24:10Z",
+      "first_seen": "2026-12-23T01:27:02Z",
+      "last_seen": "2026-12-23T01:27:02Z",
       "dedup_hash": "bddc1110cac4137e"
     },
     {
@@ -4260,8 +4260,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "4ec3fa2c8fcf7b38"
     },
     {
@@ -4284,8 +4284,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "f82fd7682276474e"
     },
     {
@@ -4308,8 +4308,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "c954cc7e42e8eeeb"
     },
     {
@@ -4332,8 +4332,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "ba4b58073a4cc08d"
     },
     {
@@ -4356,8 +4356,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "440262503df1d893"
     },
     {
@@ -4380,8 +4380,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "680265e9f0ac8c44"
     },
     {
@@ -4404,8 +4404,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "4277569bb0bb90ce"
     },
     {
@@ -4428,8 +4428,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "426b39cd2d5a61d4"
     },
     {
@@ -4452,8 +4452,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "9b00435ab30b208c"
     },
     {
@@ -4476,8 +4476,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "2b2449ca2b06527a"
     },
     {
@@ -4500,8 +4500,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "1d934108f651adbf"
     },
     {
@@ -4524,8 +4524,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "cde44ba95a2b2ba7"
     },
     {
@@ -4548,8 +4548,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "f958e6af0601a7eb"
     },
     {
@@ -4572,8 +4572,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "89be32f8b95e431d"
     },
     {
@@ -4596,8 +4596,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "3408b5c90ce36067"
     },
     {
@@ -4620,8 +4620,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "c58cbb36b7288671"
     },
     {
@@ -4644,8 +4644,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "6150ffcde5813703"
     },
     {
@@ -4668,8 +4668,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "7c73ba70f439cc44"
     },
     {
@@ -4692,8 +4692,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:14Z",
-      "last_seen": "2026-12-22T19:24:14Z",
+      "first_seen": "2026-12-23T01:27:06Z",
+      "last_seen": "2026-12-23T01:27:06Z",
       "dedup_hash": "74e4592c3cd8f5f2"
     },
     {
@@ -4716,8 +4716,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:18Z",
-      "last_seen": "2026-12-22T19:24:18Z",
+      "first_seen": "2026-12-23T01:27:10Z",
+      "last_seen": "2026-12-23T01:27:10Z",
       "dedup_hash": "e8d49f4fbe0ea331"
     },
     {
@@ -4740,8 +4740,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:18Z",
-      "last_seen": "2026-12-22T19:24:18Z",
+      "first_seen": "2026-12-23T01:27:10Z",
+      "last_seen": "2026-12-23T01:27:10Z",
       "dedup_hash": "b62c8075144ef50c"
     },
     {
@@ -4764,8 +4764,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:18Z",
-      "last_seen": "2026-12-22T19:24:18Z",
+      "first_seen": "2026-12-23T01:27:10Z",
+      "last_seen": "2026-12-23T01:27:10Z",
       "dedup_hash": "9523c380cd479e61"
     },
     {
@@ -4788,8 +4788,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:18Z",
-      "last_seen": "2026-12-22T19:24:18Z",
+      "first_seen": "2026-12-23T01:27:10Z",
+      "last_seen": "2026-12-23T01:27:10Z",
       "dedup_hash": "15c54dcd07d86b9f"
     },
     {
@@ -4812,8 +4812,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:18Z",
-      "last_seen": "2026-12-22T19:24:18Z",
+      "first_seen": "2026-12-23T01:27:10Z",
+      "last_seen": "2026-12-23T01:27:10Z",
       "dedup_hash": "b7a70d2d1604cf39"
     },
     {
@@ -4836,8 +4836,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:18Z",
-      "last_seen": "2026-12-22T19:24:18Z",
+      "first_seen": "2026-12-23T01:27:10Z",
+      "last_seen": "2026-12-23T01:27:10Z",
       "dedup_hash": "7df2ab689e307c5c"
     },
     {
@@ -4860,8 +4860,8 @@
       "description": "",
       "amenities": [],
       "sub_type": null,
-      "first_seen": "2026-12-22T19:24:18Z",
-      "last_seen": "2026-12-22T19:24:18Z",
+      "first_seen": "2026-12-23T01:27:10Z",
+      "last_seen": "2026-12-23T01:27:10Z",
       "dedup_hash": "c2e7f02f2c498a8d"
     }
   ]
